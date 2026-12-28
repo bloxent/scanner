@@ -22,7 +22,7 @@ final class Proof
     private const string NAME = '.scanner-check-';
 
     /** The words below are those of every program before this version. Raise it with each version of Node whose words were compared (daemon/src/scan.rs). */
-    private const string KNOWN_BEFORE = '1.4.0';
+    private const string KNOWN_BEFORE = '1.6.0';
 
     /** As in the program: a rule wants to see one word of each group. */
     private const array RULES = [

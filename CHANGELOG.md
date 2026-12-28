@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.4
+
+- Byteprint is called Bloxent now, and its command `byp` is `blx`. Only the name changes: your settings and your data stay as they are
+- The line "Bloxent by Zrzur" stands on every page of this extension and has to stay: without it the extensions of Bloxent stop until it is back. The panel goes on, and nothing is deleted or sent
+- A fingerprint of its own shows that the extension is ours
+- The test archive counts only when every word in it was recognised, also with versions 1.4 and 1.5 of the program on the node
+
 ## 1.0.3
 
 - Quieter in the background: while no node has the program yet, Scanner runs nothing at all on the schedule of the panel

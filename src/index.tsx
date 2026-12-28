@@ -3,10 +3,11 @@ import { definePterodactylExtension } from '@pterodactyl/sdk';
 import Notice from './Notice';
 import { useOpen } from './plans';
 import { useCount } from './useCount';
+import { named } from './named';
 
 export default definePterodactylExtension({
     setup({ screens, slots }) {
-        screens.register('main', () => import('./Page'), {
+        screens.register('main', named(() => import('./Page')), {
             visible: ({ server }) => useOpen('scanner', server),
             badge: function useBadge({ server }) {
                 const data = useCount(server?.attributes.uuid);
@@ -14,7 +15,7 @@ export default definePterodactylExtension({
                 return many > 0 ? many : undefined;
             },
         });
-        screens.register('owner', () => import('./owner/Page'));
+        screens.register('owner', named(() => import('./owner/Page')));
         slots.register('server.console.before', Notice);
     },
 });

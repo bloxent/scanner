@@ -2,7 +2,7 @@
 
 Says early when something harmful lies on a game server, how sure that is, and what to do about it.
 
-Made by [Zrzur](https://zrzur.com), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+Made by [Zrzur](https://zrzur.com), part of [Bloxent](https://github.com/bloxent): extensions and a new look for Pterodactyl v2.
 
 ![The page Security of a server with three finds](art/page.webp)
 
@@ -134,18 +134,18 @@ aside, and administrators can still check the server from the administration. Wi
 
 ## Install
 
-You need Pterodactyl v2 and the extension [Node](https://github.com/byteprinthq/node) with its program on each
+You need Pterodactyl v2 and the extension [Node](https://github.com/bloxent/node) with its program on each
 node.
 
-**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/byteprinthq/scanner/releases/latest). In the admin area open **Extensions**, press **Install**,
+**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/bloxent/scanner/releases/latest). In the admin area open **Extensions**, press **Install**,
 choose the file and tick **Enable after install**. For an update do the same with the newer file; the panel asks before it replaces the old one.
 
-**With one press.** Our free page [Byteprint](https://github.com/byteprinthq/byteprint#install) in the admin area lists all our extensions, installs and updates them, and goes back when
+**With one press.** Our page [Bloxent](https://github.com/bloxent/bloxent#install) in the admin area lists all our extensions, installs and updates them, and goes back when
 you do not like a version. You bring it into the panel once.
 
-**With one line.** [byp](https://github.com/byteprinthq/byteprint) is our free tool for the machine the panel runs on. It installs, updates and takes back:
+**With one line.** [blx](https://github.com/bloxent/bloxent) is our tool for the machine the panel runs on. It installs, updates and takes back:
 
-    byp install https://github.com/byteprinthq/scanner
+    blx install https://github.com/bloxent/scanner
 
 The queue worker and the
 scheduler (cron) of the panel have to run, as Pterodactyl asks for anyway. If ClamAV is installed on a node, its finds are shown too. While no node has the program yet, Scanner runs nothing on the schedule.
@@ -193,7 +193,7 @@ At first nothing. Files are never sent anywhere.
 
 ## Remove it
 
-    byp remove scanner
+    blx remove scanner
 
 Nothing stays on the panel: history, rules, lists, marks and settings are deleted.
 Remove it while it is switched on: when it is off, the panel does not ask it to tidy up, and its tables (`scanner_...`) stay in the database.
@@ -209,13 +209,13 @@ A check that is running while the extension is switched off or removed ends quie
 
 ## Build it yourself
 
-    byp dev
+    blx dev
 
 `tests/unit.php`, `tests/panel.php`, `tests/blind.php` (a node that went blind) and `tests/honest.php` say in their first lines how they are run.
 
 ## Made by Zrzur
 
-This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+This is part of [Bloxent](https://github.com/bloxent), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
 Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
@@ -229,3 +229,5 @@ Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zr
 - Parts that came from others keep their own licence. They are named in the file.
 
 The source is open to read; it is not "open source" in the sense of the Open Source Initiative, because of the third point.
+
+The line "Bloxent by Zrzur" has to stay visible. Where it is removed or hidden, the extensions of Bloxent stop until it is back. The panel, its servers and its files are not touched, and nothing is sent to us. Other changes to the code are allowed as the license says.
